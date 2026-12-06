@@ -1,0 +1,901 @@
+﻿"EventosPorSegundo","TempoTotalSysbench","LatenciaMediaMs","TempoParedeSegundos","Backend","Log","Threads","Erro","ExitCode","TotalEventos","PrimeMax","LatenciaP95Ms","DataHora","DuracaoConfiguradaSegundos","Repeticao","Sucesso"
+"797,47","10,0005","1,25","10,271","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   797.47
+
+General statistics:
+    total time:                          10.0005s
+    total number of events:              7976
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.92
+         95th percentile:                        1.30
+         sum:                                 9991.88
+
+Threads fairness:
+    events (avg/stddev):           7976.0000/0.00
+    execution time (avg/stddev):   9.9919/0.00","1","","0","7976","20000","1,3","2026-12-06T06:22:04","10","1","True"
+"799,25","10,001","1,25","10,299","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.25
+
+General statistics:
+    total time:                          10.0010s
+    total number of events:              7994
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.78
+         95th percentile:                        1.27
+         sum:                                 9992.46
+
+Threads fairness:
+    events (avg/stddev):           7994.0000/0.00
+    execution time (avg/stddev):   9.9925/0.00","1","","0","7994","20000","1,27","2026-12-06T06:22:14","10","2","True"
+"798,58","10,0003","1,25","10,279","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   798.58
+
+General statistics:
+    total time:                          10.0003s
+    total number of events:              7987
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.77
+         95th percentile:                        1.27
+         sum:                                 9992.42
+
+Threads fairness:
+    events (avg/stddev):           7987.0000/0.00
+    execution time (avg/stddev):   9.9924/0.00","1","","0","7987","20000","1,27","2026-12-06T06:22:24","10","3","True"
+"800,22","10,0011","1,25","10,288","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   800.22
+
+General statistics:
+    total time:                          10.0011s
+    total number of events:              8004
+
+Latency (ms):
+         min:                                    1.23
+         avg:                                    1.25
+         max:                                    1.57
+         95th percentile:                        1.27
+         sum:                                 9994.47
+
+Threads fairness:
+    events (avg/stddev):           8004.0000/0.00
+    execution time (avg/stddev):   9.9945/0.00","1","","0","8004","20000","1,27","2026-12-06T06:22:35","10","4","True"
+"799,15","10,0009","1,25","10,285","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.15
+
+General statistics:
+    total time:                          10.0009s
+    total number of events:              7993
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.74
+         95th percentile:                        1.27
+         sum:                                 9992.84
+
+Threads fairness:
+    events (avg/stddev):           7993.0000/0.00
+    execution time (avg/stddev):   9.9928/0.00","1","","0","7993","20000","1,27","2026-12-06T06:22:45","10","5","True"
+"799,12","10,0012","1,25","10,296","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.12
+
+General statistics:
+    total time:                          10.0012s
+    total number of events:              7993
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.62
+         95th percentile:                        1.27
+         sum:                                 9992.97
+
+Threads fairness:
+    events (avg/stddev):           7993.0000/0.00
+    execution time (avg/stddev):   9.9930/0.00","1","","0","7993","20000","1,27","2026-12-06T06:22:55","10","6","True"
+"798,87","10,0006","1,25","10,274","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   798.87
+
+General statistics:
+    total time:                          10.0006s
+    total number of events:              7990
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.72
+         95th percentile:                        1.27
+         sum:                                 9992.97
+
+Threads fairness:
+    events (avg/stddev):           7990.0000/0.00
+    execution time (avg/stddev):   9.9930/0.00","1","","0","7990","20000","1,27","2026-12-06T06:23:06","10","7","True"
+"799,74","10,0013","1,25","10,284","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.74
+
+General statistics:
+    total time:                          10.0013s
+    total number of events:              7999
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.49
+         95th percentile:                        1.27
+         sum:                                 9993.98
+
+Threads fairness:
+    events (avg/stddev):           7999.0000/0.00
+    execution time (avg/stddev):   9.9940/0.00","1","","0","7999","20000","1,27","2026-12-06T06:23:16","10","8","True"
+"799,74","10,0009","1,25","10,285","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.74
+
+General statistics:
+    total time:                          10.0009s
+    total number of events:              7999
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.76
+         95th percentile:                        1.27
+         sum:                                 9994.22
+
+Threads fairness:
+    events (avg/stddev):           7999.0000/0.00
+    execution time (avg/stddev):   9.9942/0.00","1","","0","7999","20000","1,27","2026-12-06T06:23:26","10","9","True"
+"799,46","10,0007","1,25","10,259","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.46
+
+General statistics:
+    total time:                          10.0007s
+    total number of events:              7996
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.76
+         95th percentile:                        1.27
+         sum:                                 9993.33
+
+Threads fairness:
+    events (avg/stddev):           7996.0000/0.00
+    execution time (avg/stddev):   9.9933/0.00","1","","0","7996","20000","1,27","2026-12-06T06:23:37","10","10","True"
+"799,98","10,0007","1,25","10,277","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.98
+
+General statistics:
+    total time:                          10.0007s
+    total number of events:              8001
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.55
+         95th percentile:                        1.27
+         sum:                                 9994.27
+
+Threads fairness:
+    events (avg/stddev):           8001.0000/0.00
+    execution time (avg/stddev):   9.9943/0.00","1","","0","8001","20000","1,27","2026-12-06T06:23:47","10","11","True"
+"798,81","10,0013","1,25","10,276","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   798.81
+
+General statistics:
+    total time:                          10.0013s
+    total number of events:              7990
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.40
+         95th percentile:                        1.27
+         sum:                                 9993.36
+
+Threads fairness:
+    events (avg/stddev):           7990.0000/0.00
+    execution time (avg/stddev):   9.9934/0.00","1","","0","7990","20000","1,27","2026-12-06T06:23:57","10","12","True"
+"798,69","10,0003","1,25","10,294","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   798.69
+
+General statistics:
+    total time:                          10.0003s
+    total number of events:              7988
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.82
+         95th percentile:                        1.27
+         sum:                                 9992.69
+
+Threads fairness:
+    events (avg/stddev):           7988.0000/0.00
+    execution time (avg/stddev):   9.9927/0.00","1","","0","7988","20000","1,27","2026-12-06T06:24:07","10","13","True"
+"797,76","10,0007","1,25","10,27","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   797.76
+
+General statistics:
+    total time:                          10.0007s
+    total number of events:              7979
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.92
+         95th percentile:                        1.27
+         sum:                                 9992.55
+
+Threads fairness:
+    events (avg/stddev):           7979.0000/0.00
+    execution time (avg/stddev):   9.9925/0.00","1","","0","7979","20000","1,27","2026-12-06T06:24:18","10","14","True"
+"799,7","10,0002","1,25","10,283","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.70
+
+General statistics:
+    total time:                          10.0002s
+    total number of events:              7998
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.65
+         95th percentile:                        1.27
+         sum:                                 9992.53
+
+Threads fairness:
+    events (avg/stddev):           7998.0000/0.00
+    execution time (avg/stddev):   9.9925/0.00","1","","0","7998","20000","1,27","2026-12-06T06:24:28","10","15","True"
+"799,07","10,0006","1,25","10,264","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.07
+
+General statistics:
+    total time:                          10.0006s
+    total number of events:              7992
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.82
+         95th percentile:                        1.27
+         sum:                                 9993.52
+
+Threads fairness:
+    events (avg/stddev):           7992.0000/0.00
+    execution time (avg/stddev):   9.9935/0.00","1","","0","7992","20000","1,27","2026-12-06T06:24:38","10","16","True"
+"800,57","10,0007","1,25","10,276","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   800.57
+
+General statistics:
+    total time:                          10.0007s
+    total number of events:              8007
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.38
+         95th percentile:                        1.27
+         sum:                                 9994.22
+
+Threads fairness:
+    events (avg/stddev):           8007.0000/0.00
+    execution time (avg/stddev):   9.9942/0.00","1","","0","8007","20000","1,27","2026-12-06T06:24:49","10","17","True"
+"797,62","10,0012","1,25","10,274","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   797.62
+
+General statistics:
+    total time:                          10.0012s
+    total number of events:              7978
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.81
+         95th percentile:                        1.27
+         sum:                                 9993.49
+
+Threads fairness:
+    events (avg/stddev):           7978.0000/0.00
+    execution time (avg/stddev):   9.9935/0.00","1","","0","7978","20000","1,27","2026-12-06T06:24:59","10","18","True"
+"800,25","10,0008","1,25","10,279","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   800.25
+
+General statistics:
+    total time:                          10.0008s
+    total number of events:              8004
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.73
+         95th percentile:                        1.27
+         sum:                                 9993.67
+
+Threads fairness:
+    events (avg/stddev):           8004.0000/0.00
+    execution time (avg/stddev):   9.9937/0.00","1","","0","8004","20000","1,27","2026-12-06T06:25:09","10","19","True"
+"798,16","10,0007","1,25","10,277","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   798.16
+
+General statistics:
+    total time:                          10.0007s
+    total number of events:              7983
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.87
+         95th percentile:                        1.27
+         sum:                                 9992.85
+
+Threads fairness:
+    events (avg/stddev):           7983.0000/0.00
+    execution time (avg/stddev):   9.9928/0.00","1","","0","7983","20000","1,27","2026-12-06T06:25:19","10","20","True"
+"797,97","10,0005","1,25","10,288","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   797.97
+
+General statistics:
+    total time:                          10.0005s
+    total number of events:              7981
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.53
+         95th percentile:                        1.27
+         sum:                                 9992.39
+
+Threads fairness:
+    events (avg/stddev):           7981.0000/0.00
+    execution time (avg/stddev):   9.9924/0.00","1","","0","7981","20000","1,27","2026-12-06T06:25:30","10","21","True"
+"799,88","10,0005","1,25","10,281","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.88
+
+General statistics:
+    total time:                          10.0005s
+    total number of events:              8000
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.77
+         95th percentile:                        1.27
+         sum:                                 9993.44
+
+Threads fairness:
+    events (avg/stddev):           8000.0000/0.00
+    execution time (avg/stddev):   9.9934/0.00","1","","0","8000","20000","1,27","2026-12-06T06:25:40","10","22","True"
+"800,04","10,0008","1,25","10,27","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   800.04
+
+General statistics:
+    total time:                          10.0008s
+    total number of events:              8002
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.66
+         95th percentile:                        1.27
+         sum:                                 9993.62
+
+Threads fairness:
+    events (avg/stddev):           8002.0000/0.00
+    execution time (avg/stddev):   9.9936/0.00","1","","0","8002","20000","1,27","2026-12-06T06:25:50","10","23","True"
+"799,25","10,0011","1,25","10,276","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.25
+
+General statistics:
+    total time:                          10.0011s
+    total number of events:              7994
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    2.18
+         95th percentile:                        1.27
+         sum:                                 9993.76
+
+Threads fairness:
+    events (avg/stddev):           7994.0000/0.00
+    execution time (avg/stddev):   9.9938/0.00","1","","0","7994","20000","1,27","2026-12-06T06:26:01","10","24","True"
+"795,34","10,0008","1,26","10,275","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   795.34
+
+General statistics:
+    total time:                          10.0008s
+    total number of events:              7955
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.26
+         max:                                    1.59
+         95th percentile:                        1.30
+         sum:                                 9992.98
+
+Threads fairness:
+    events (avg/stddev):           7955.0000/0.00
+    execution time (avg/stddev):   9.9930/0.00","1","","0","7955","20000","1,3","2026-12-06T06:26:11","10","25","True"
+"796,71","10,0013","1,25","10,272","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   796.71
+
+General statistics:
+    total time:                          10.0013s
+    total number of events:              7969
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.65
+         95th percentile:                        1.30
+         sum:                                 9992.83
+
+Threads fairness:
+    events (avg/stddev):           7969.0000/0.00
+    execution time (avg/stddev):   9.9928/0.00","1","","0","7969","20000","1,3","2026-12-06T06:26:21","10","26","True"
+"797,81","10,0013","1,25","10,292","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   797.81
+
+General statistics:
+    total time:                          10.0013s
+    total number of events:              7980
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.97
+         95th percentile:                        1.27
+         sum:                                 9993.26
+
+Threads fairness:
+    events (avg/stddev):           7980.0000/0.00
+    execution time (avg/stddev):   9.9933/0.00","1","","0","7980","20000","1,27","2026-12-06T06:26:31","10","27","True"
+"799,51","10,0004","1,25","10,304","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.51
+
+General statistics:
+    total time:                          10.0004s
+    total number of events:              7996
+
+Latency (ms):
+         min:                                    1.23
+         avg:                                    1.25
+         max:                                    1.56
+         95th percentile:                        1.27
+         sum:                                 9992.76
+
+Threads fairness:
+    events (avg/stddev):           7996.0000/0.00
+    execution time (avg/stddev):   9.9928/0.00","1","","0","7996","20000","1,27","2026-12-06T06:26:42","10","28","True"
+"797,83","10,0012","1,25","10,307","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   797.83
+
+General statistics:
+    total time:                          10.0012s
+    total number of events:              7980
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.65
+         95th percentile:                        1.27
+         sum:                                 9993.60
+
+Threads fairness:
+    events (avg/stddev):           7980.0000/0.00
+    execution time (avg/stddev):   9.9936/0.00","1","","0","7980","20000","1,27","2026-12-06T06:26:52","10","29","True"
+"799,04","10,001","1,25","10,296","Docker VMM","sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   799.04
+
+General statistics:
+    total time:                          10.0010s
+    total number of events:              7992
+
+Latency (ms):
+         min:                                    1.24
+         avg:                                    1.25
+         max:                                    1.86
+         95th percentile:                        1.27
+         sum:                                 9991.79
+
+Threads fairness:
+    events (avg/stddev):           7992.0000/0.00
+    execution time (avg/stddev):   9.9918/0.00","1","","0","7992","20000","1,27","2026-12-06T06:27:02","10","30","True"
